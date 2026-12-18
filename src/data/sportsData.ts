@@ -63,7 +63,7 @@ export const sportsData: SportData[] = [
   products: [
   {
     name: 'PP Interlocking Tiles',
-    image: "https://img.rocket.new/generatedImages/rocket_gen_img_196d50468-1784878139241.png",
+    image: "/assets/images/surfaces/pp-interlocking-tiles.jpg",
     alt: 'PP interlocking tiles for badminton court surface',
     specs: [
     { label: 'Size', value: '1×1 ft' },
@@ -78,7 +78,7 @@ export const sportsData: SportData[] = [
   },
   {
     name: 'Acrylic Sports Flooring',
-    image: "https://img.rocket.new/generatedImages/rocket_gen_img_10dc814c6-1778832436636.png",
+    image: "/assets/images/surfaces/acrylic-sports-flooring.png",
     alt: 'Acrylic sports flooring for badminton court',
     specs: [
     { label: 'Standard System', value: '5-Layer Acrylic' },
@@ -91,7 +91,7 @@ export const sportsData: SportData[] = [
   },
   {
     name: 'PVC Sports Flooring',
-    image: 'https://img.rocket.new/generatedImages/rocket_gen_img_196d50468-1784878139241.png',
+    image: '/assets/images/surfaces/pvc-flooring.jpg',
     alt: 'PVC sports flooring for indoor badminton court',
     specs: [
     { label: '4.5mm', value: 'Comfort & Grip' },
@@ -103,7 +103,7 @@ export const sportsData: SportData[] = [
   },
   {
     name: 'Wooden Flooring',
-    image: "https://img.rocket.new/generatedImages/rocket_gen_img_1c0c41ec9-1772226714692.png",
+    image: "/assets/images/surfaces/wooden-flooring.jpg",
     alt: 'Premium wooden flooring for professional badminton court',
     specs: [
     { label: 'Maple Wood', value: 'Premium Finish' },
@@ -144,7 +144,7 @@ export const sportsData: SportData[] = [
   products: [
   {
     name: 'Artificial Turf — Football',
-    image: "https://img.rocket.new/generatedImages/rocket_gen_img_138e4dde0-1773792639999.png",
+    image: "/assets/images/surfaces/artificial-turf.jpg",
     alt: 'Premium artificial turf for football ground',
     specs: [
     { label: 'Pile Height', value: '40–60 mm' },
@@ -163,7 +163,8 @@ export const sportsData: SportData[] = [
   services: ['Site Survey & Planning', 'Design & Engineering', 'Civil & Foundation Works', 'Artificial Turf Installation', 'Drainage Systems', 'Perimeter Fencing', 'Floodlighting', 'Goal Posts & Accessories', '2D & 3D Design'],
   projects: [
   { name: 'GoRally', location: 'Kudlu Gate, Bengaluru', type: 'Multi-sport', isActual: true },
-  { name: 'GoRally', location: 'Aghara, Bengaluru', type: 'Multi-sport (Indoor)', isActual: true }],
+  { name: 'GoRally', location: 'Aghara, Bengaluru', type: 'Multi-sport (Indoor)', isActual: true },
+  { name: 'National Hill View School — Unit 2 Turf', location: 'Bengaluru', type: 'Football', isActual: true }],
 
   standards: ['FIFA Quality Standards (design reference)', 'IS Codes for Civil Works'],
   seo: {
@@ -217,7 +218,7 @@ export const sportsData: SportData[] = [
   },
   {
     name: 'PP Interlocking Tiles',
-    image: "https://img.rocket.new/generatedImages/rocket_gen_img_1f27f33b0-1784878137580.png",
+    image: "/assets/images/surfaces/pp-interlocking-tiles.jpg",
     alt: 'PP interlocking tiles for tennis court surface',
     specs: [
     { label: 'Size', value: '1×1 ft per tile' },
@@ -260,7 +261,7 @@ export const sportsData: SportData[] = [
   products: [
   {
     name: 'Acrylic Sports Flooring',
-    image: "https://img.rocket.new/generatedImages/rocket_gen_img_10dc814c6-1778832436636.png",
+    image: "/assets/images/surfaces/acrylic-sports-flooring.png",
     alt: 'Acrylic sports flooring for pickleball court',
     specs: [
     { label: 'Standard System', value: '5-Layer Acrylic' },
@@ -273,7 +274,7 @@ export const sportsData: SportData[] = [
   },
   {
     name: 'PP Interlocking Tiles',
-    image: "https://img.rocket.new/generatedImages/rocket_gen_img_106d88112-1784878137725.png",
+    image: "/assets/images/surfaces/pp-interlocking-tiles.jpg",
     alt: 'PP interlocking tiles for pickleball court',
     specs: [
     { label: 'Size', value: '1×1 ft per tile' },
@@ -286,7 +287,7 @@ export const sportsData: SportData[] = [
   },
   {
     name: 'PVC Sports Flooring',
-    image: 'https://img.rocket.new/generatedImages/rocket_gen_img_196d50468-1784878139241.png',
+    image: '/assets/images/surfaces/pvc-flooring.jpg',
     alt: 'PVC sports flooring for indoor pickleball court',
     specs: [
     { label: '4.5mm', value: 'Comfort & Grip' },
@@ -299,7 +300,9 @@ export const sportsData: SportData[] = [
 
   services: ['Site Survey & Planning', 'Design & Engineering', 'Civil & Foundation Works', 'Surface Installation', 'Net Systems', 'Fencing', 'Lighting Solutions', '2D & 3D Design'],
   projects: [
-  { name: '11 Point Club', location: 'Bengaluru', type: 'Multi-sport', isActual: true }],
+  { name: '11 Point Club', location: 'Bengaluru', type: 'Multi-sport', isActual: true },
+  { name: 'GoRally', location: 'Agara, Bengaluru', type: 'Pickleball', isActual: true },
+  { name: 'Noah Sports', location: 'Bengaluru', type: 'Pickleball', isActual: true }],
 
   standards: ['USA Pickleball Guidelines', 'ITF (for surface certification)', 'LABOSPORT Certified'],
   seo: {
@@ -327,7 +330,7 @@ export const sportsData: SportData[] = [
   products: [
   {
     name: 'PP Interlocking Tiles',
-    image: "https://img.rocket.new/generatedImages/rocket_gen_img_1f27f33b0-1784878137580.png",
+    image: "/assets/images/surfaces/pp-interlocking-tiles.jpg",
     alt: 'FIBA-certified PP interlocking tiles for basketball court',
     specs: [
     { label: 'Size', value: '1×1 ft per tile' },
@@ -341,7 +344,7 @@ export const sportsData: SportData[] = [
   },
   {
     name: 'Acrylic Sports Flooring',
-    image: "https://img.rocket.new/generatedImages/rocket_gen_img_1ce368334-1786451952485.png",
+    image: "/assets/images/surfaces/acrylic-sports-flooring.png",
     alt: 'Acrylic sports flooring for basketball court',
     specs: [
     { label: 'Standard System', value: '5-Layer Acrylic' },
@@ -354,7 +357,7 @@ export const sportsData: SportData[] = [
   },
   {
     name: 'Wooden Flooring',
-    image: "https://img.rocket.new/generatedImages/rocket_gen_img_1e6ae303c-1781710723147.png",
+    image: "/assets/images/surfaces/wooden-flooring.jpg",
     alt: 'Premium wooden flooring for professional basketball court',
     specs: [
     { label: 'Maple Wood', value: 'Premium Finish' },
@@ -396,7 +399,7 @@ export const sportsData: SportData[] = [
   products: [
   {
     name: 'PVC Sports Flooring',
-    image: 'https://img.rocket.new/generatedImages/rocket_gen_img_196d50468-1784878139241.png',
+    image: '/assets/images/surfaces/pvc-flooring.jpg',
     alt: 'PVC sports flooring for squash court',
     specs: [
     { label: '4.5mm', value: 'Comfort & Grip' },
@@ -408,7 +411,7 @@ export const sportsData: SportData[] = [
   },
   {
     name: 'Wooden Flooring',
-    image: 'https://img.rocket.new/generatedImages/rocket_gen_img_11a08be07-1768765571042.png',
+    image: '/assets/images/surfaces/wooden-flooring.jpg',
     alt: 'Premium wooden flooring for squash court',
     specs: [
     { label: 'Maple Wood', value: 'Premium Finish' },
@@ -491,7 +494,7 @@ export const sportsData: SportData[] = [
   products: [
   {
     name: 'Artificial Turf — Cricket',
-    image: "https://img.rocket.new/generatedImages/rocket_gen_img_1ba353434-1768331492598.png",
+    image: "/assets/images/surfaces/artificial-turf.jpg",
     alt: 'Artificial turf for cricket practice nets and outfield',
     specs: [
     { label: 'Pile Height', value: '10–40 mm' },
@@ -580,7 +583,8 @@ export const sportsData: SportData[] = [
 
   services: ['Site Survey & Planning', 'Design & Engineering', 'Civil & Foundation Works', 'Steel Structure Installation', 'Glass Panel Installation', 'Artificial Turf', 'LED Lighting', 'Net Installation'],
   projects: [
-  { name: 'GoRally', location: 'Kudlu Gate, Bengaluru', type: 'Multi-sport', isActual: true }],
+  { name: 'GoRally', location: 'Kudlu Gate, Bengaluru', type: 'Multi-sport', isActual: true },
+  { name: 'Noah Sports', location: 'Bengaluru', type: 'Padel', isActual: true }],
 
   standards: ['FIP – International Padel Federation', 'IS Codes for Civil Works'],
   seo: {
@@ -608,7 +612,7 @@ export const sportsData: SportData[] = [
   products: [
   {
     name: 'PP Interlocking Tiles — Skating',
-    image: "https://img.rocket.new/generatedImages/rocket_gen_img_106d88112-1784878137725.png",
+    image: "/assets/images/surfaces/pp-interlocking-tiles.jpg",
     alt: 'PP interlocking tiles for skating rink surface',
     specs: [
     { label: 'Size', value: '1×1 ft per tile' },
@@ -652,7 +656,7 @@ export const sportsData: SportData[] = [
   products: [
   {
     name: 'PP Interlocking Tiles',
-    image: "https://img.rocket.new/generatedImages/rocket_gen_img_1f27f33b0-1784878137580.png",
+    image: "/assets/images/surfaces/pp-interlocking-tiles.jpg",
     alt: 'PP interlocking tiles for multipurpose sports court',
     specs: [
     { label: 'Size', value: '1×1 ft per tile' },
@@ -666,7 +670,7 @@ export const sportsData: SportData[] = [
   },
   {
     name: 'Acrylic Sports Flooring',
-    image: "https://img.rocket.new/generatedImages/rocket_gen_img_1f27f33b0-1784878137580.png",
+    image: "/assets/images/surfaces/acrylic-sports-flooring.png",
     alt: 'Acrylic sports flooring for multipurpose court',
     specs: [
     { label: 'Standard System', value: '5-Layer Acrylic' },
@@ -694,17 +698,22 @@ export const sportsData: SportData[] = [
 
 
 export const allProjects = [
-{ name: 'Cricket Nets, JSS Public School', location: 'Bengaluru', sport: 'Cricket', image: "https://img.rocket.new/generatedImages/rocket_gen_img_19c9e1d4b-1785825366866.png", alt: 'Cricket practice nets at JSS Public School Bengaluru' },
-{ name: 'Kristu Jayanti College', location: 'Bengaluru', sport: 'Multipurpose', image: "https://img.rocket.new/generatedImages/rocket_gen_img_1506133c0-1786451950381.png", alt: 'Multi-sport court at Kristu Jayanti College Bengaluru' },
-{ name: 'Social Grid', location: 'Bengaluru', sport: 'Multipurpose', image: "https://img.rocket.new/generatedImages/rocket_gen_img_1940b70fd-1786451952525.png", alt: 'Sports facility at Social Grid Bengaluru' },
-{ name: 'Badminton Court, Whitefield', location: 'Whitefield, Bengaluru', sport: 'Badminton', image: "https://img.rocket.new/generatedImages/rocket_gen_img_1bb9994e1-1767703622400.png", alt: 'Professional badminton court at Whitefield Bengaluru' },
-{ name: '11 Point Club', location: 'Bengaluru', sport: 'Multipurpose', image: "https://img.rocket.new/generatedImages/rocket_gen_img_13e2dc0c1-1786451952526.png", alt: 'Sports court at 11 Point Club Bengaluru' },
-{ name: 'National Hill View School', location: 'RR Nagar, Bengaluru', sport: 'Multipurpose', image: "https://img.rocket.new/generatedImages/rocket_gen_img_1501aeacc-1767952704008.png", alt: 'Sports facility at National Hill View School RR Nagar Bengaluru' },
-{ name: 'National Public School', location: 'Bengaluru', sport: 'Multipurpose', image: 'https://img.rocket.new/generatedImages/rocket_gen_img_1b526241a-1766766522105.png', alt: 'Sports court at National Public School Bengaluru' },
+{ name: 'Cricket Nets, JSS Public School', location: 'HSR Layout, Bengaluru', sport: 'Cricket', image: '/assets/images/portfolio/jss-public-school-hsr.png', alt: 'Cricket practice nets at JSS Public School HSR Layout Bengaluru' },
+{ name: 'Kristu Jayanti College', location: 'Bengaluru', sport: 'Multipurpose', image: '/assets/images/portfolio/kjc-college.png', alt: 'Multi-sport court at Kristu Jayanti College Bengaluru' },
+{ name: 'Social Grid', location: 'Whitefield, Bengaluru', sport: 'Multipurpose', image: '/assets/images/portfolio/social-grid-whitefield.png', alt: 'Sports facility at Social Grid Whitefield Bengaluru' },
+{ name: 'Badminton Court, Whitefield', location: 'Whitefield, Bengaluru', sport: 'Badminton', image: '/assets/images/portfolio/badminton-court-whitefield.jpg', alt: 'Professional badminton court at Whitefield Bengaluru' },
+{ name: '11 Point Club', location: 'Bengaluru', sport: 'Pickleball', image: '/assets/images/portfolio/11-point-club.jpg', alt: 'Sports court at 11 Point Club Bengaluru' },
+{ name: 'National Hill View School — Unit 1', location: 'RR Nagar, Bengaluru', sport: 'Multipurpose', image: '/assets/images/portfolio/nhv-unit-1.png', alt: 'Sports facility at National Hill View School Unit 1 RR Nagar Bengaluru' },
+{ name: 'National Hill View School — Unit 2 Turf', location: 'Bengaluru', sport: 'Football', image: '/assets/images/portfolio/nhv-unit-2-turf.jpg', alt: 'Artificial football turf at National Hill View School Unit 2 Bengaluru' },
+{ name: 'Kids Play Area — NHV Unit 1', location: 'RR Nagar, Bengaluru', sport: 'Multipurpose', image: '/assets/images/portfolio/kids-play-area-nhv-unit-1.jpg', alt: 'Kids play area at National Hill View School Unit 1 Bengaluru' },
+{ name: 'National Public School', location: 'Kalkere, Bengaluru', sport: 'Multipurpose', image: '/assets/images/portfolio/nps-kalkere.jpg', alt: 'Sports court at National Public School Kalkere Bengaluru' },
 { name: 'ShriRam Prestige Estates', location: 'Doddalapura, Bengaluru', sport: 'Multipurpose', image: "https://img.rocket.new/generatedImages/rocket_gen_img_1e27f7a58-1786451952517.png", alt: 'Multi-sport court at ShriRam Prestige Estates Doddalapura Bengaluru' },
-{ name: 'GoRally', location: 'Kudlu Gate, Bengaluru', sport: 'Tennis', image: "https://img.rocket.new/generatedImages/rocket_gen_img_1e2e19795-1786451952559.png", alt: 'Tennis court at GoRally Kudlu Gate Bengaluru' },
-{ name: 'GoRally', location: 'Aghara, Bengaluru', sport: 'Tennis', image: "https://img.rocket.new/generatedImages/rocket_gen_img_14b2b6a71-1786451953136.png", alt: 'Indoor sports facility at GoRally Aghara Bengaluru' },
-{ name: 'Unorthodox Arena', location: 'Bengaluru', sport: 'Multipurpose', image: "https://img.rocket.new/generatedImages/rocket_gen_img_1d051c345-1786451952638.png", alt: 'Multi-sport arena at Unorthodox Arena Bengaluru' }];
+{ name: 'GoRally', location: 'Kudlu Gate, Bengaluru', sport: 'Padel', image: '/assets/images/portfolio/gorally-kudlu.png', alt: 'Multi-sport courts at GoRally Kudlu Gate Bengaluru' },
+{ name: 'GoRally', location: 'Agara, Bengaluru', sport: 'Pickleball', image: '/assets/images/portfolio/gorally-agara-pickleball.png', alt: 'Pickleball court at GoRally Agara Bengaluru' },
+{ name: 'Noah Sports — Pickleball', location: 'Bengaluru', sport: 'Pickleball', image: '/assets/images/portfolio/noah-pickleball.png', alt: 'Pickleball court at Noah Sports Bengaluru' },
+{ name: 'Noah Sports — Padel Court', location: 'Bengaluru', sport: 'Padel', image: '/assets/images/portfolio/noah-padel-court.png', alt: 'Padel court at Noah Sports Bengaluru' },
+{ name: 'KIA Motors — Clay Volleyball Courts', location: 'Penukonda', sport: 'Volleyball', image: '/assets/images/portfolio/kia-motors-volleyball.png', alt: 'Clay volleyball courts at KIA Motors Penukonda' },
+{ name: 'Unorthodox Sports Arena', location: 'Sarjapur, Bengaluru', sport: 'Multipurpose', image: '/assets/images/portfolio/unorthodox-sports-arena.png', alt: 'Multi-sport arena at Unorthodox Sports Arena Sarjapur Bengaluru' }];
 
 
 export const clients = [

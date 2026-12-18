@@ -5,8 +5,9 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import FloatingButtons from '@/components/FloatingButtons';
 import Link from 'next/link';
+import Image from 'next/image';
 
-type Category = 'All' | 'Football' | 'Badminton' | 'Tennis' | 'Pickleball' | 'Basketball' | 'Cricket' | 'Padel' | 'Multipurpose';
+type Category = 'All' | 'Football' | 'Badminton' | 'Pickleball' | 'Basketball' | 'Cricket' | 'Padel' | 'Volleyball' | 'Multipurpose';
 
 interface Project {
   id: number;
@@ -16,27 +17,31 @@ interface Project {
   year: string;
   area: string;
   desc: string;
-  emoji: string;
+  image: string;
   featured?: boolean;
 }
 
 
 const projects: Project[] = [
-  { id: 1, name: 'GoRally Multi-Sport Arena', category: 'Padel', location: 'Kudlu Gate, Bengaluru', year: '2024', area: '22,000 sq.ft', desc: 'Turnkey multi-sport complex featuring FIP-certified padel courts, artificial football turf, tennis courts, and LED floodlighting.', emoji: '🎾', featured: true },
-  { id: 2, name: 'Cricket Nets, JSS Public School', category: 'Cricket', location: 'Bengaluru', year: '2024', area: '8,500 sq.ft', desc: 'Professional artificial turf cricket practice nets with precision civil sub-base, drainage, and structural boundary netting.', emoji: '🏏', featured: true },
-  { id: 3, name: 'Badminton Court, Whitefield', category: 'Badminton', location: 'Whitefield, Bengaluru', year: '2024', area: '10,500 sq.ft', desc: 'BWF-compliant indoor badminton facility with high-performance cushioned flooring, court markings, and anti-glare arena lighting.', emoji: '🏸', featured: true },
-  { id: 4, name: 'Kristu Jayanti College', category: 'Basketball', location: 'Bengaluru', year: '2024', area: '18,500 sq.ft', desc: 'Collegiate sports complex engineered with FIBA-standard basketball courts and certified multi-sport PP interlocking surfaces.', emoji: '🏀', featured: true },
-  { id: 5, name: 'GoRally Indoor Arena', category: 'Tennis', location: 'Aghara, Bengaluru', year: '2024', area: '16,000 sq.ft', desc: 'Indoor multi-sport facility featuring ITF-compliant tennis, synthetic football turf, and all-weather playing surfaces.', emoji: '🎾' },
-  { id: 6, name: '11 Point Club', category: 'Pickleball', location: 'Bengaluru', year: '2024', area: '9,200 sq.ft', desc: 'USA Pickleball-compliant courts with 8-layer cushion acrylic surfacing, net systems, perimeter fencing, and LED lighting.', emoji: '🏓' },
-  { id: 7, name: 'National Hill View School', category: 'Multipurpose', location: 'RR Nagar, Bengaluru', year: '2023', area: '25,000 sq.ft', desc: 'School sports infrastructure featuring synthetic PU athletic running track and multi-sport courts with drainage systems.', emoji: '🏃' },
-  { id: 8, name: 'National Public School', category: 'Basketball', location: 'Bengaluru', year: '2024', area: '12,000 sq.ft', desc: 'Outdoor basketball and multi-sport campus court built with FIBA-certified PP interlocking tiles, hoops, and fencing.', emoji: '🏀' },
-  { id: 9, name: 'ShriRam Prestige Estates', category: 'Multipurpose', location: 'Doddalapura, Bengaluru', year: '2024', area: '14,000 sq.ft', desc: 'Residential community multi-sport court combining badminton, basketball, volleyball, and tennis markings on one surface.', emoji: '🏟️' },
-  { id: 10, name: 'Social Grid Arena', category: 'Multipurpose', location: 'Bengaluru', year: '2024', area: '11,000 sq.ft', desc: 'Multi-sport and skating rink facility built with high-load PP interlocking tiles and perimeter safety barriers.', emoji: '⛸️' },
-  { id: 11, name: 'Unorthodox Arena', category: 'Multipurpose', location: 'Bengaluru', year: '2024', area: '15,500 sq.ft', desc: 'Indoor sports hub featuring WSF-standard squash court flooring, glass back wall integration, and multi-sport zones.', emoji: '🎯' },
-  { id: 12, name: 'Champions Turf Ground', category: 'Football', location: 'Bengaluru', year: '2024', area: '18,000 sq.ft', desc: 'FIFA-quality 50mm artificial turf football pitch with shock pad, 3-layer backing, goal posts, and stadium floodlights.', emoji: '⚽' },
+  { id: 1, name: 'GoRally Multi-Sport Arena', category: 'Padel', location: 'Kudlu Gate, Bengaluru', year: '2024', area: '22,000 sq.ft', desc: 'Turnkey multi-sport complex featuring FIP-certified padel courts, artificial football turf, tennis courts, and LED floodlighting.', image: '/assets/images/portfolio/gorally-kudlu.png', featured: true },
+  { id: 2, name: 'Cricket Nets, JSS Public School', category: 'Cricket', location: 'HSR Layout, Bengaluru', year: '2024', area: '8,500 sq.ft', desc: 'Professional artificial turf cricket practice nets with precision civil sub-base, drainage, and structural boundary netting.', image: '/assets/images/portfolio/jss-public-school-hsr.png', featured: true },
+  { id: 3, name: 'Badminton Court, Whitefield', category: 'Badminton', location: 'Whitefield, Bengaluru', year: '2024', area: '10,500 sq.ft', desc: 'BWF-compliant indoor badminton facility with high-performance cushioned flooring, court markings, and anti-glare arena lighting.', image: '/assets/images/portfolio/badminton-court-whitefield.jpg', featured: true },
+  { id: 4, name: 'Kristu Jayanti College', category: 'Basketball', location: 'Bengaluru', year: '2024', area: '18,500 sq.ft', desc: 'Collegiate sports complex engineered with FIBA-standard basketball courts and certified multi-sport PP interlocking surfaces.', image: '/assets/images/portfolio/kjc-college.png', featured: true },
+  { id: 5, name: 'GoRally Pickleball Court', category: 'Pickleball', location: 'Agara, Bengaluru', year: '2024', area: '16,000 sq.ft', desc: 'Indoor pickleball and multi-sport facility featuring USA Pickleball-compliant courts and all-weather playing surfaces.', image: '/assets/images/portfolio/gorally-agara-pickleball.png' },
+  { id: 6, name: '11 Point Club', category: 'Pickleball', location: 'Bengaluru', year: '2024', area: '9,200 sq.ft', desc: 'USA Pickleball-compliant courts with 8-layer cushion acrylic surfacing, net systems, perimeter fencing, and LED lighting.', image: '/assets/images/portfolio/11-point-club.jpg' },
+  { id: 7, name: 'National Hill View School — Unit 1', category: 'Multipurpose', location: 'RR Nagar, Bengaluru', year: '2023', area: '25,000 sq.ft', desc: 'School sports infrastructure featuring synthetic PU athletic running track and multi-sport courts with drainage systems.', image: '/assets/images/portfolio/nhv-unit-1.png' },
+  { id: 8, name: 'National Hill View School — Unit 2 Turf', category: 'Football', location: 'Bengaluru', year: '2024', area: '18,000 sq.ft', desc: 'Artificial turf football ground with shock pad, 3-layer PU/Latex backing, drainage sub-base, and perimeter fencing.', image: '/assets/images/portfolio/nhv-unit-2-turf.jpg' },
+  { id: 9, name: 'Kids Play Area — NHV Unit 1', category: 'Multipurpose', location: 'RR Nagar, Bengaluru', year: '2024', area: '4,500 sq.ft', desc: 'Dedicated EPDM cushioned kids play zone with slip-resistant safety flooring and vibrant multi-colour surfacing.', image: '/assets/images/portfolio/kids-play-area-nhv-unit-1.jpg' },
+  { id: 10, name: 'National Public School', category: 'Basketball', location: 'Kalkere, Bengaluru', year: '2024', area: '12,000 sq.ft', desc: 'Outdoor basketball and multi-sport campus court built with FIBA-certified PP interlocking tiles, hoops, and fencing.', image: '/assets/images/portfolio/nps-kalkere.jpg' },
+  { id: 11, name: 'ShriRam Prestige Estates', category: 'Multipurpose', location: 'Doddalapura, Bengaluru', year: '2024', area: '14,000 sq.ft', desc: 'Residential community multi-sport court combining badminton, basketball, volleyball, and tennis markings on one surface.', image: 'https://img.rocket.new/generatedImages/rocket_gen_img_1e27f7a58-1786451952517.png' },
+  { id: 12, name: 'Social Grid Arena', category: 'Multipurpose', location: 'Whitefield, Bengaluru', year: '2024', area: '11,000 sq.ft', desc: 'Multi-sport and skating rink facility built with high-load PP interlocking tiles and perimeter safety barriers.', image: '/assets/images/portfolio/social-grid-whitefield.png' },
+  { id: 13, name: 'Unorthodox Sports Arena', category: 'Multipurpose', location: 'Sarjapur, Bengaluru', year: '2024', area: '15,500 sq.ft', desc: 'Multi-sport turf and indoor hub featuring football, box cricket, squash, and multi-sport zones.', image: '/assets/images/portfolio/unorthodox-sports-arena.png' },
+  { id: 14, name: 'Noah Sports — Pickleball Court', category: 'Pickleball', location: 'Bengaluru', year: '2024', area: '7,500 sq.ft', desc: 'Precision pickleball facility built with cushion acrylic surfacing, net posts, and stadium-grade floodlighting.', image: '/assets/images/portfolio/noah-pickleball.png' },
+  { id: 15, name: 'Noah Sports — Padel Court', category: 'Padel', location: 'Bengaluru', year: '2024', area: '6,800 sq.ft', desc: 'FIP-certified padel court engineered with 12mm toughened glass enclosure, steel structure, and 13mm turf.', image: '/assets/images/portfolio/noah-padel-court.png' },
+  { id: 16, name: 'KIA Motors — Clay Volleyball Courts', category: 'Volleyball', location: 'Penukonda', year: '2024', area: '10,000 sq.ft', desc: 'Corporate campus clay volleyball courts engineered with proper drainage, perimeter fencing, and tournament line markings.', image: '/assets/images/portfolio/kia-motors-volleyball.png' },
 ];
 
-const categories: Category[] = ['All', 'Football', 'Badminton', 'Tennis', 'Pickleball', 'Basketball', 'Cricket', 'Padel', 'Multipurpose'];
+const categories: Category[] = ['All', 'Football', 'Badminton', 'Pickleball', 'Basketball', 'Cricket', 'Padel', 'Volleyball', 'Multipurpose'];
 
 const ITEMS_PER_PAGE = 9;
 
@@ -148,15 +153,22 @@ export default function PortfolioPage() {
                     className="bg-white rounded-2xl overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 group cursor-pointer"
                     onClick={() => setLightbox(project)}
                   >
-                    {/* Image Placeholder */}
-                    <div className="relative h-52 bg-gradient-to-br from-[#1F3A5F] to-[#162d4a] flex items-center justify-center overflow-hidden">
-                      <span className="text-6xl opacity-30 group-hover:opacity-50 transition-opacity group-hover:scale-110 transition-transform duration-500">{project.emoji}</span>
+                    {/* Project Image */}
+                    <div className="relative h-52 bg-gradient-to-br from-[#1F3A5F] to-[#162d4a] overflow-hidden">
+                      <Image
+                        src={project.image}
+                        alt={`${project.name} — ${project.location}`}
+                        fill
+                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                        className="object-cover transition-transform duration-500 group-hover:scale-105"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/20" />
                       {project.featured && (
-                        <div className="absolute top-3 left-3 bg-[#D4AF37] text-[#1F3A5F] text-xs font-bold px-2 py-1 rounded-full">
+                        <div className="absolute top-3 left-3 bg-[#D4AF37] text-[#1F3A5F] text-xs font-bold px-2 py-1 rounded-full z-10">
                           Featured
                         </div>
                       )}
-                      <div className="absolute top-3 right-3 bg-white/10 backdrop-blur-sm text-white text-xs px-2 py-1 rounded-full">
+                      <div className="absolute top-3 right-3 bg-[#1F3A5F]/80 backdrop-blur-sm text-white text-xs px-2.5 py-1 rounded-full z-10">
                         {project.category}
                       </div>
                     </div>
@@ -245,18 +257,25 @@ export default function PortfolioPage() {
             className="bg-white rounded-3xl max-w-lg w-full overflow-hidden shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="h-56 bg-gradient-to-br from-[#1F3A5F] to-[#162d4a] flex items-center justify-center relative">
-              <span className="text-8xl opacity-40">{lightbox.emoji}</span>
-              <div className="absolute top-4 right-4">
+            <div className="h-56 bg-gradient-to-br from-[#1F3A5F] to-[#162d4a] relative overflow-hidden">
+              <Image
+                src={lightbox.image}
+                alt={`${lightbox.name} — ${lightbox.location}`}
+                fill
+                sizes="(max-width: 640px) 100vw, 512px"
+                className="object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/20" />
+              <div className="absolute top-4 right-4 z-10">
                 <button
                   onClick={() => setLightbox(null)}
-                  className="w-8 h-8 rounded-full bg-white/20 hover:bg-white/40 flex items-center justify-center text-white transition-colors"
+                  className="w-8 h-8 rounded-full bg-black/40 hover:bg-black/60 flex items-center justify-center text-white transition-colors"
                 >
                   ✕
                 </button>
               </div>
               {lightbox.featured && (
-                <div className="absolute top-4 left-4 bg-[#D4AF37] text-[#1F3A5F] text-xs font-bold px-3 py-1 rounded-full">
+                <div className="absolute top-4 left-4 z-10 bg-[#D4AF37] text-[#1F3A5F] text-xs font-bold px-3 py-1 rounded-full">
                   Featured Project
                 </div>
               )}
