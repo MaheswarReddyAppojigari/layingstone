@@ -245,16 +245,31 @@ const projects = [
 const projectFilters = ['All', 'Badminton', 'Tennis', 'Cricket', 'Multipurpose'];
 
 /* ─── Clients ─────────────────────────────────────────────────────────────── */
-const clients = [
-'Shriram Properties', 'Sporthood', 'NHVPS Bangalore', 'Noah Sports',
-'Light & Prosperity', 'Rabina Sports Academy', '11. Club', 'Coolulu',
-'Loco Bear', 'Salarpuria Sattva', 'Unorthodox Sports Arena', 'KIA',
-'Bhive Workspace', 'The Art of Living', 'Go Rally', 'Turfpark',
-'JSS Public School', 'Kristu Jayanti University', 'Social Grid'];
+const clients: { name: string; logo: string; bg?: string }[] = [
+  { name: 'Shriram Properties', logo: '/assets/images/clients/shriram-properties.png' },
+  { name: 'Sporthood', logo: '/assets/images/clients/sporthood.png' },
+  { name: 'NHVPS Bangalore', logo: '/assets/images/clients/nhvps.png', bg: '#B91C1C' },
+  { name: 'Noah Sports', logo: '/assets/images/clients/noah-sports.svg' },
+  { name: 'Light & Prosperity', logo: '/assets/images/clients/light-and-prosperity.svg' },
+  { name: 'Rabina Sports Academy', logo: '/assets/images/clients/rabina-sports-academy.svg' },
+  { name: '11. Club', logo: '/assets/images/clients/11-club.png' },
+  { name: 'Coolulu', logo: '/assets/images/clients/coolulu.png', bg: '#0F2744' },
+  { name: 'Loco Bear', logo: '/assets/images/clients/loco-bear.png' },
+  { name: 'Salarpuria Sattva', logo: '/assets/images/clients/salarpuria-sattva.svg' },
+  { name: 'Unorthodox Sports Arena', logo: '/assets/images/clients/unorthodox-sports-arena.svg' },
+  { name: 'KIA', logo: '/assets/images/clients/kia.svg' },
+  { name: 'Bhive Workspace', logo: '/assets/images/clients/bhive-workspace.png' },
+  { name: 'The Art of Living', logo: '/assets/images/clients/art-of-living.svg' },
+  { name: 'Go Rally', logo: '/assets/images/clients/go-rally.svg', bg: '#0D3476' },
+  { name: 'Turfpark', logo: '/assets/images/clients/turfpark.svg' },
+  { name: 'JSS Public School', logo: '/assets/images/clients/jss-public-school.svg' },
+  { name: 'Kristu Jayanti University', logo: '/assets/images/clients/kristu-jayanti.webp' },
+  { name: 'Social Grid', logo: '/assets/images/clients/social-grid.svg' },
+];
 
 
 /* ─── Fade-in hook ────────────────────────────────────────────────────────── */
-function useFadeIn(threshold = 0.1) {
+function useFadeIn(threshold = 0.02) {
   const ref = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(false);
   useEffect(() => {
@@ -273,17 +288,22 @@ function SportCard({ sport, index }: {sport: typeof sports[0];index: number;}) {
   return (
     <Link
       href={`/sport-infra/${sport.slug}`}
-      className="group relative overflow-hidden cursor-pointer"
+      className="group relative block w-full h-full overflow-hidden cursor-pointer"
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
-      style={{ aspectRatio: index === 0 || index === 3 ? '1/1.2' : '1/1' }}>
+      style={{
+        aspectRatio: index === 4 || index === 9 ? '2/1' : index === 0 || index === 3 ? '1/1.2' : '1/1',
+        minHeight: index === 0 ? '320px' : '200px',
+      }}>
       
       {/* Background image */}
       <div className="absolute inset-0 overflow-hidden">
-        <img
+        <Image
           src={sport.image}
           alt={sport.alt}
-          className="w-full h-full object-cover transition-transform duration-700"
+          fill
+          sizes={index === 0 ? '(max-width: 768px) 100vw, 50vw' : '(max-width: 768px) 50vw, 25vw'}
+          className="object-cover transition-transform duration-700"
           style={{ transform: hovered ? 'scale(1.08)' : 'scale(1)' }} />
         
         <div
@@ -868,16 +888,19 @@ export default function SportInfraPage() {
               </div>
               <div className="space-y-0">
                 {[
-                { body: 'ITF', full: 'International Tennis Federation', note: 'Tennis court surfaces designed to ITF standards' },
-                { body: 'USA Pickleball', full: 'USA Pickleball Association', note: 'Pickleball courts built to USA Pickleball guidelines' },
-                { body: 'FIBA', full: 'Fédération Internationale de Basketball', note: 'Basketball courts designed to FIBA standards; PP tiles FIBA-certified' },
-                { body: 'BWF', full: 'Badminton World Federation', note: 'Badminton courts designed to BWF standards' },
-                { body: 'FIP', full: 'International Padel Federation', note: 'Padel courts built to FIP specifications' },
-                { body: 'World Athletics', full: 'World Athletics', note: 'Athletic tracks designed to World Athletics standards' },
-                { body: 'LABOSPORT', full: 'LABOSPORT Certified', note: 'PP Interlocking Tiles independently certified by LABOSPORT' },
-                { body: 'IS Codes', full: 'Indian Standards', note: 'All civil works follow IS 456, IS 10262, IS 2720, IRC SP:20, IS 1892' }].
+                { body: 'ITF', full: 'International Tennis Federation', note: 'Tennis court surfaces designed to ITF standards', logo: '/assets/images/standards/itf.svg' },
+                { body: 'USA Pickleball', full: 'USA Pickleball Association', note: 'Pickleball courts built to USA Pickleball guidelines', logo: '/assets/images/standards/usa-pickleball.svg' },
+                { body: 'FIBA', full: 'Fédération Internationale de Basketball', note: 'Basketball courts designed to FIBA standards; PP tiles FIBA-certified', logo: '/assets/images/standards/fiba.svg' },
+                { body: 'BWF', full: 'Badminton World Federation', note: 'Badminton courts designed to BWF standards', logo: '/assets/images/standards/bwf.svg' },
+                { body: 'FIP', full: 'International Padel Federation', note: 'Padel courts built to FIP specifications', logo: '/assets/images/standards/fip.png' },
+                { body: 'World Athletics', full: 'World Athletics', note: 'Athletic tracks designed to World Athletics standards', logo: '/assets/images/standards/world-athletics.png' },
+                { body: 'LABOSPORT', full: 'LABOSPORT Certified', note: 'PP Interlocking Tiles independently certified by LABOSPORT', logo: '/assets/images/standards/labosport.png' },
+                { body: 'IS Codes', full: 'Indian Standards', note: 'All civil works follow IS 456, IS 10262, IS 2720, IRC SP:20, IS 1892', logo: '/assets/images/standards/bis.svg' }].
                 map((s) =>
-                <div key={s.body} className="flex gap-6 py-5 border-b border-gray-100 last:border-0 group hover:bg-[#F3F3F3] -mx-4 px-4 transition-colors duration-200">
+                <div key={s.body} className="flex items-center gap-5 py-5 border-b border-gray-100 last:border-0 group hover:bg-[#F3F3F3] -mx-4 px-4 transition-colors duration-200">
+                    <div className="flex-shrink-0 w-16 h-12 bg-white border border-gray-100 rounded-lg p-1.5 flex items-center justify-center">
+                      <img src={s.logo} alt={`${s.full} logo`} className="max-h-full max-w-full object-contain" />
+                    </div>
                     <div className="flex-shrink-0 w-28">
                       <span className="font-bold text-[#1F3A5F] text-sm group-hover:text-[#C6A15B] transition-colors duration-200">{s.body}</span>
                     </div>
@@ -909,13 +932,24 @@ export default function SportInfraPage() {
               </div>
               <h2 className="text-4xl font-bold text-[#1F3A5F]">Our Valued Clients</h2>
             </div>
-            <div className="flex flex-wrap justify-center gap-3">
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
               {clients.map((client) =>
               <div
-                key={client}
-                className="bg-white border border-gray-200 px-6 py-3 text-[#1F3A5F] font-semibold text-sm tracking-wide hover:border-[#C6A15B]/50 hover:bg-[#C6A15B]/5 transition-all duration-300">
-                
-                  {client}
+                key={client.name}
+                className="bg-white border border-gray-200 rounded-xl p-4 flex flex-col items-center justify-between gap-3 hover:border-[#C6A15B]/50 hover:shadow-md transition-all duration-300">
+                  <div
+                    className="w-full h-20 rounded-lg flex items-center justify-center p-2.5 overflow-hidden"
+                    style={{ backgroundColor: client.bg || '#FFFFFF' }}
+                  >
+                    <img
+                      src={client.logo}
+                      alt={`${client.name} logo`}
+                      className="max-h-full max-w-full object-contain"
+                    />
+                  </div>
+                  <span className="text-[#1F3A5F] font-semibold text-xs text-center tracking-wide leading-tight">
+                    {client.name}
+                  </span>
                 </div>
               )}
             </div>

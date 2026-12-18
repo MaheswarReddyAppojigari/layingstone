@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120" fill="none">
+  <circle cx="90" cy="30" r="8" fill="#1E3A8A"/>
+  <path d="M90 42C76 42 66 36 58 28L52 35C62 46 75 53 90 53C105 53 118 46 128 35L122 28C114 36 104 42 90 42Z" fill="#1E3A8A"/>
+  <path d="M68 58C72 72 80 82 90 88C100 82 108 72 112 58H100C98 67 94 74 90 78C86 74 82 67 80 58H68Z" fill="#1E3A8A"/>
+  <text x="90" y="106" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="13" letter-spacing="0.5" fill="#1E3A8A">JSS PUBLIC SCHOOL</text>
+</svg>

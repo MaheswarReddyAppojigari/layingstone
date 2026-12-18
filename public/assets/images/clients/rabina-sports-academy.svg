@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" fill="none">
+  <circle cx="80" cy="60" r="48" stroke="#F59E0B" stroke-width="4" fill="#FFFBEB"/>
+  <text x="80" y="42" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="12" fill="#D97706">RABINA</text>
+  <text x="80" y="56" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="12" fill="#D97706">SPORTS</text>
+  <ellipse cx="69" cy="70" rx="8" ry="10" transform="rotate(-25 69 70)" stroke="#0EA5E9" stroke-width="2.5"/>
+  <line x1="74" y1="78" x2="84" y2="92" stroke="#0EA5E9" stroke-width="2.5" stroke-linecap="round"/>
+  <ellipse cx="91" cy="70" rx="8" ry="10" transform="rotate(25 91 70)" stroke="#F97316" stroke-width="2.5"/>
+  <line x1="86" y1="78" x2="76" y2="92" stroke="#F97316" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="80" y="102" text-anchor="middle" font-family="Arial, sans-serif" font-weight="600" font-size="6.5" fill="#64748B">SPORTS ACADEMY</text>
+</svg>

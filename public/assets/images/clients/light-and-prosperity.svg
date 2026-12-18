@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120" fill="none">
+  <circle cx="90" cy="46" r="24" stroke="#C6A15B" stroke-width="3" fill="#1F3A5F"/>
+  <path d="M90 28V35M77 33L82 38M103 33L98 38M72 46H79M101 46H108" stroke="#F0CC50" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M82 50C82 45.5817 85.5817 42 90 42C94.4183 42 98 45.5817 98 50C98 53 96 55 94 56H86C84 55 82 53 82 50Z" fill="#F0CC50"/>
+  <rect x="86" y="58" width="8" height="3" rx="1.5" fill="#C6A15B"/>
+  <text x="90" y="92" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="12" letter-spacing="0.8" fill="#1F3A5F">LIGHT &amp; PROSPERITY</text>
+</svg>

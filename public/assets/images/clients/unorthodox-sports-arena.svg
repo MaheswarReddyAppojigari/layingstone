@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" fill="none">
+  <path d="M36 16H124V68C124 92 80 108 80 108C80 108 36 92 36 68V16Z" fill="#0284C7" stroke="#0F172A" stroke-width="3"/>
+  <path d="M44 24H116V66C116 84 80 98 80 98C80 98 44 84 44 66V24Z" fill="#FFFFFF"/>
+  <path d="M52 28L66 44L80 28L94 44L108 28V48H52V28Z" fill="#F59E0B"/>
+  <circle cx="80" cy="64" r="16" fill="#0F172A" stroke="#0F172A" stroke-width="2"/>
+  <polygon points="80,54 87,59 84,68 76,68 73,59" fill="#FFFFFF"/>
+  <rect x="28" y="68" width="104" height="20" rx="3" fill="#DC2626" stroke="#0F172A" stroke-width="2"/>
+  <text x="80" y="81" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="11" fill="#FFFFFF">UNORTHODOX</text>
+  <text x="80" y="116" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="8.5" fill="#1F3A5F">SPORTS ARENA</text>
+</svg>

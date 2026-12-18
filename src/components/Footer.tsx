@@ -4,7 +4,7 @@ import AppLogo from '@/components/ui/AppLogo';
 
 const footerLinks = {
   services: [
-    { label: 'Sport Infrastructure', href: '/sport-infra' },
+    { label: 'Sports Infra', href: '/sport-infra' },
   ],
   company: [
     { label: 'About Us', href: '/#about' },

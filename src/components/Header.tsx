@@ -5,26 +5,20 @@ import Link from 'next/link';
 import AppLogo from '@/components/ui/AppLogo';
 import { Bars3Icon, XMarkIcon, ChevronDownIcon } from '@heroicons/react/24/outline';
 
-const navLinks = [
-  { label: 'Home', href: '/' },
-  { label: 'About', href: '/#about' },
-  {
-    label: 'Services',
-    href: '/sport-infra',
-    children: [
-      { label: 'Sport Infra', href: '/sport-infra' },
-    ],
-  },
-  { label: 'Portfolio', href: '/portfolio' },
-  { label: 'Careers', href: '/#careers' },
-  { label: 'Contact', href: '/contact' },
-];
-
 interface NavItemType {
   label: string;
   href: string;
   children?: NavItemType[];
 }
+
+const navLinks: NavItemType[] = [
+  { label: 'Home', href: '/' },
+  { label: 'About', href: '/#about' },
+  { label: 'Sports Infra', href: '/sport-infra' },
+  { label: 'Portfolio', href: '/portfolio' },
+  { label: 'Careers', href: '/#careers' },
+  { label: 'Contact', href: '/contact' },
+];
 
 function DesktopDropdown({
   items,
