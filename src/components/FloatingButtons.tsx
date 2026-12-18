@@ -20,7 +20,7 @@ export default function FloatingButtons() {
       <div className="fixed bottom-6 right-6 z-50 flex flex-col gap-3">
         {/* WhatsApp */}
         <a
-          href="https://wa.me/918123069600?text=Hi%20LayingStone%2C%20I%20am%20interested%20in%20your%20construction%20services."
+          href="https://wa.me/918123069600?text=Hi%20LayingStone%2C%20I%20am%20interested%20in%20your%20sports%20infrastructure%20services."
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Contact us on WhatsApp"

@@ -23,12 +23,12 @@ export default function FeaturedProjects() {
         <div className={`flex flex-col sm:flex-row sm:items-end justify-between mb-14 gap-4 transition-all duration-700 ${visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <div>
             <div className="accent-line mb-4" />
-            <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-3">Our Work</p>
+            <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-3">Sports Portfolio</p>
             <h2 id="portfolio-heading" className="text-section-title font-bold text-foreground">
-              Featured Projects
+              Featured Sports Projects
             </h2>
           </div>
-          <Link href="/#portfolio" className="btn-outline-navy text-sm whitespace-nowrap flex-shrink-0">
+          <Link href="/portfolio" className="btn-outline-navy text-sm whitespace-nowrap flex-shrink-0">
             View All Projects <ArrowRightIcon className="w-4 h-4" />
           </Link>
         </div>
@@ -76,7 +76,7 @@ export default function FeaturedProjects() {
               >
                 <AppImage
                   src={project?.image}
-                  alt={`${project?.title} — construction project in ${project?.location}`}
+                  alt={`${project?.title} — sports infrastructure project in ${project?.location}`}
                   fill
                   className="object-cover"
                   sizes="200px"

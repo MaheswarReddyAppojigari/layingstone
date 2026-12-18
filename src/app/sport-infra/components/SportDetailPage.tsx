@@ -216,7 +216,7 @@ export default function SportDetailPage({ sport }: SportDetailPageProps) {
             </h2>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
               {sport.projects.map((project) => (
-                <div key={project.name} className="group bg-white border border-gray-100 hover:border-[#C6A15B]/40 p-8 hover:shadow-xl transition-all duration-300">
+                <div key={`${project.name}-${project.location}-${project.type}`} className="group bg-white border border-gray-100 hover:border-[#C6A15B]/40 p-8 hover:shadow-xl transition-all duration-300">
                   <div className="flex items-start justify-between mb-6">
                     <div className="w-8 h-0.5 bg-[#C6A15B] group-hover:w-12 transition-all duration-300" />
                     {project.isActual ? (

@@ -3,13 +3,13 @@
 import React, { useEffect, useRef, useState } from 'react';
 
 const steps = [
-  { number: '01', title: 'Consultation', desc: 'We understand your vision, budget, and requirements in a detailed discovery session.' },
-  { number: '02', title: 'Planning', desc: 'Comprehensive project plan with timeline, cost breakdown, and material schedule.' },
-  { number: '03', title: 'Design', desc: '2D floor plans, 3D elevations, and interior concepts for your approval.' },
-  { number: '04', title: 'Procurement', desc: 'Sourcing branded materials from verified suppliers with quality certificates.' },
-  { number: '05', title: 'Construction', desc: 'Execution by certified engineers with daily progress updates and site supervision.' },
-  { number: '06', title: 'Quality Check', desc: '100+ point quality inspection at each milestone before proceeding.' },
-  { number: '07', title: 'Handover', desc: 'Snag-free handover with complete documentation, warranties, and after-care.' },
+  { number: '01', title: 'Site Survey', desc: 'We assess your plot dimensions, soil conditions, sport goals, and budget in a detailed site survey.' },
+  { number: '02', title: 'Planning', desc: 'Drainage engineering, sub-base specification, timeline, and itemized turnkey cost breakdown.' },
+  { number: '03', title: '2D & 3D Design', desc: 'Precision court layouts, floodlighting plans, and 3D renders aligned to international sports standards.' },
+  { number: '04', title: 'Procurement', desc: 'Sourcing certified turfs, acrylic systems, wooden floors, and PP tiles from global partner brands.' },
+  { number: '05', title: 'Execution', desc: 'Precision civil base work, surface installation, fencing, and lighting by specialist sports teams.' },
+  { number: '06', title: 'Quality Check', desc: 'Multi-point inspection for slope, shock absorption, line markings, and standard compliance.' },
+  { number: '07', title: 'Handover & Care', desc: 'Snag-free handover with surface warranties up to 8 years and ongoing maintenance support.' },
 ];
 
 export default function ProcessSection() {
@@ -29,7 +29,7 @@ export default function ProcessSection() {
           <div className="accent-line mx-auto mb-4" />
           <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-3">How We Work</p>
           <h2 id="process-heading" className="text-section-title font-bold text-foreground">
-            Our Construction Process
+            Our Sports Infra Process
           </h2>
         </div>
 

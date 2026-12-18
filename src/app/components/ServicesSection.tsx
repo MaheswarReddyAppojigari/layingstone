@@ -23,10 +23,10 @@ export default function ServicesSection() {
           <div className="accent-line mx-auto mb-4" />
           <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-3">Our Services</p>
           <h2 id="services-heading" className="text-section-title font-bold text-foreground">
-            End-to-End Construction Solutions
+            Turnkey Sports Infrastructure Solutions
           </h2>
           <p className="mt-4 text-muted-foreground max-w-2xl mx-auto">
-            From foundation to finishing — we deliver complete construction solutions across every domain.
+            From civil sub-base to international-grade playing surfaces — complete sports facility construction built to perform.
           </p>
         </div>
 
@@ -43,7 +43,7 @@ export default function ServicesSection() {
               <div className="relative h-52 overflow-hidden">
                 <AppImage
                   src={service?.image}
-                  alt={`${service?.title} — premium construction project by LayingStone`}
+                  alt={`${service?.title} — turnkey sports infrastructure by LayingStone`}
                   fill
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"

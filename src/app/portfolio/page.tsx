@@ -6,7 +6,7 @@ import Footer from '@/components/Footer';
 import FloatingButtons from '@/components/FloatingButtons';
 import Link from 'next/link';
 
-type Category = 'All' | 'Residential' | 'Commercial' | 'Residential Interiors' | 'Commercial Interiors' | 'Sport Infra' | 'Landscaping';
+type Category = 'All' | 'Football' | 'Badminton' | 'Tennis' | 'Pickleball' | 'Basketball' | 'Cricket' | 'Padel' | 'Multipurpose';
 
 interface Project {
   id: number;
@@ -22,25 +22,21 @@ interface Project {
 
 
 const projects: Project[] = [
-  { id: 1, name: 'Prestige Villa, Whitefield', category: 'Residential', location: 'Bangalore', year: '2025', area: '4,200 sq.ft', desc: 'A contemporary 4BHK villa with premium finishes, landscaped garden, and smart home integration.', emoji: '🏡', featured: true },
-  { id: 2, name: 'Skyline Corporate Park', category: 'Commercial', location: 'Hyderabad', year: '2025', area: '45,000 sq.ft', desc: 'Grade-A office complex with IGBC Green certification, modern amenities, and flexible floor plates.', emoji: '🏢', featured: true },
-  { id: 3, name: 'Serene Living Interiors', category: 'Residential Interiors', location: 'Chennai', year: '2024', area: '2,800 sq.ft', desc: 'Complete 3BHK interior transformation with modular kitchen, custom wardrobes, and luxury bathrooms.', emoji: '🛋️', featured: true },
-  { id: 4, name: 'TechHub Office Fit-out', category: 'Commercial Interiors', location: 'Pune', year: '2025', area: '8,500 sq.ft', desc: 'Activity-based office design for a leading IT company with collaborative zones and branded environments.', emoji: '💼' },
-  { id: 5, name: 'Champions Arena', category: 'Sport Infra', location: 'Bangalore', year: '2024', area: '12,000 sq.ft', desc: 'FIFA-certified synthetic turf football pitch with floodlighting, drainage, and spectator seating.', emoji: '⚽', featured: true },
-  { id: 6, name: 'Green Oasis Garden', category: 'Landscaping', location: 'Hyderabad', year: '2025', area: '6,000 sq.ft', desc: 'Tropical residential garden with water feature, pergola, outdoor lighting, and lawn development.', emoji: '🌿' },
-  { id: 7, name: 'Heritage Bungalow Renovation', category: 'Residential', location: 'Mysore', year: '2024', area: '5,500 sq.ft', desc: 'Complete renovation of a heritage bungalow preserving original character while adding modern amenities.', emoji: '🏠' },
-  { id: 8, name: 'Metro Retail Complex', category: 'Commercial', location: 'Mumbai', year: '2024', area: '28,000 sq.ft', desc: 'Multi-level retail complex with premium anchor stores, food court, and entertainment zone.', emoji: '🛍️' },
-  { id: 9, name: 'Luxury Penthouse Interiors', category: 'Residential Interiors', location: 'Bangalore', year: '2025', area: '4,500 sq.ft', desc: 'Ultra-luxury penthouse interior with Italian marble, custom furniture, and smart home automation.', emoji: '✨' },
-  { id: 10, name: 'Grand Hotel Lobby', category: 'Commercial Interiors', location: 'Chennai', year: '2024', area: '12,000 sq.ft', desc: 'Five-star hotel lobby and common area fit-out with premium materials and bespoke lighting design.', emoji: '🏨' },
-  { id: 11, name: 'Olympic Training Centre', category: 'Sport Infra', location: 'Pune', year: '2024', area: '25,000 sq.ft', desc: 'Multi-sport indoor facility with certified surfaces for basketball, badminton, and athletics.', emoji: '🏟️' },
-  { id: 12, name: 'Corporate Campus Grounds', category: 'Landscaping', location: 'Bangalore', year: '2025', area: '2 acres', desc: 'Complete landscaping of a corporate campus with formal gardens, water features, and outdoor seating.', emoji: '🌳' },
-  { id: 13, name: 'Riverside Luxury Homes', category: 'Residential', location: 'Kochi', year: '2023', area: '3,800 sq.ft', desc: 'Cluster of 8 luxury villas with river views, private pools, and premium construction quality.', emoji: '🏘️' },
-  { id: 14, name: 'Medical Centre Construction', category: 'Commercial', location: 'Hyderabad', year: '2023', area: '18,000 sq.ft', desc: 'NABH-compliant medical centre with OT suites, ICU, and diagnostic facilities.', emoji: '🏥' },
-  { id: 15, name: 'Modern Villa Interiors', category: 'Residential Interiors', location: 'Hyderabad', year: '2023', area: '3,200 sq.ft', desc: 'Contemporary villa interiors with open-plan living, modular kitchen, and home theatre.', emoji: '🛏️' },
-  { id: 16, name: 'Tennis Academy Courts', category: 'Sport Infra', location: 'Chennai', year: '2023', area: '8,000 sq.ft', desc: 'Four ITF-standard tennis courts with synthetic surface, lighting, and spectator gallery.', emoji: '🎾' },
+  { id: 1, name: 'GoRally Multi-Sport Arena', category: 'Padel', location: 'Kudlu Gate, Bengaluru', year: '2024', area: '22,000 sq.ft', desc: 'Turnkey multi-sport complex featuring FIP-certified padel courts, artificial football turf, tennis courts, and LED floodlighting.', emoji: '🎾', featured: true },
+  { id: 2, name: 'Cricket Nets, JSS Public School', category: 'Cricket', location: 'Bengaluru', year: '2024', area: '8,500 sq.ft', desc: 'Professional artificial turf cricket practice nets with precision civil sub-base, drainage, and structural boundary netting.', emoji: '🏏', featured: true },
+  { id: 3, name: 'Badminton Court, Whitefield', category: 'Badminton', location: 'Whitefield, Bengaluru', year: '2024', area: '10,500 sq.ft', desc: 'BWF-compliant indoor badminton facility with high-performance cushioned flooring, court markings, and anti-glare arena lighting.', emoji: '🏸', featured: true },
+  { id: 4, name: 'Kristu Jayanti College', category: 'Basketball', location: 'Bengaluru', year: '2024', area: '18,500 sq.ft', desc: 'Collegiate sports complex engineered with FIBA-standard basketball courts and certified multi-sport PP interlocking surfaces.', emoji: '🏀', featured: true },
+  { id: 5, name: 'GoRally Indoor Arena', category: 'Tennis', location: 'Aghara, Bengaluru', year: '2024', area: '16,000 sq.ft', desc: 'Indoor multi-sport facility featuring ITF-compliant tennis, synthetic football turf, and all-weather playing surfaces.', emoji: '🎾' },
+  { id: 6, name: '11 Point Club', category: 'Pickleball', location: 'Bengaluru', year: '2024', area: '9,200 sq.ft', desc: 'USA Pickleball-compliant courts with 8-layer cushion acrylic surfacing, net systems, perimeter fencing, and LED lighting.', emoji: '🏓' },
+  { id: 7, name: 'National Hill View School', category: 'Multipurpose', location: 'RR Nagar, Bengaluru', year: '2023', area: '25,000 sq.ft', desc: 'School sports infrastructure featuring synthetic PU athletic running track and multi-sport courts with drainage systems.', emoji: '🏃' },
+  { id: 8, name: 'National Public School', category: 'Basketball', location: 'Bengaluru', year: '2024', area: '12,000 sq.ft', desc: 'Outdoor basketball and multi-sport campus court built with FIBA-certified PP interlocking tiles, hoops, and fencing.', emoji: '🏀' },
+  { id: 9, name: 'ShriRam Prestige Estates', category: 'Multipurpose', location: 'Doddalapura, Bengaluru', year: '2024', area: '14,000 sq.ft', desc: 'Residential community multi-sport court combining badminton, basketball, volleyball, and tennis markings on one surface.', emoji: '🏟️' },
+  { id: 10, name: 'Social Grid Arena', category: 'Multipurpose', location: 'Bengaluru', year: '2024', area: '11,000 sq.ft', desc: 'Multi-sport and skating rink facility built with high-load PP interlocking tiles and perimeter safety barriers.', emoji: '⛸️' },
+  { id: 11, name: 'Unorthodox Arena', category: 'Multipurpose', location: 'Bengaluru', year: '2024', area: '15,500 sq.ft', desc: 'Indoor sports hub featuring WSF-standard squash court flooring, glass back wall integration, and multi-sport zones.', emoji: '🎯' },
+  { id: 12, name: 'Champions Turf Ground', category: 'Football', location: 'Bengaluru', year: '2024', area: '18,000 sq.ft', desc: 'FIFA-quality 50mm artificial turf football pitch with shock pad, 3-layer backing, goal posts, and stadium floodlights.', emoji: '⚽' },
 ];
 
-const categories: Category[] = ['All', 'Residential', 'Commercial', 'Residential Interiors', 'Commercial Interiors', 'Sport Infra', 'Landscaping'];
+const categories: Category[] = ['All', 'Football', 'Badminton', 'Tennis', 'Pickleball', 'Basketball', 'Cricket', 'Padel', 'Multipurpose'];
 
 const ITEMS_PER_PAGE = 9;
 
@@ -91,7 +87,7 @@ export default function PortfolioPage() {
               <span className="block text-[#D4AF37]">Our Legacy</span>
             </h1>
             <p className="text-white/70 text-lg">
-              500+ completed projects across residential, commercial, interiors, sports, and landscaping — each a testament to our commitment to quality.
+              Completed sports infrastructure projects across football turfs, badminton &amp; tennis courts, cricket nets, padel arenas, and multi-sport complexes.
             </p>
           </div>
         </section>
@@ -225,14 +221,14 @@ export default function PortfolioPage() {
         {/* CTA */}
         <section className="py-20 bg-gradient-to-r from-[#1F3A5F] to-[#162d4a]">
           <div className="max-w-4xl mx-auto px-4 text-center">
-            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Your Project Could Be Next</h2>
-            <p className="text-white/70 text-lg mb-10">Join 500+ satisfied clients who trusted LayingStone to build their vision.</p>
+            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Your Sports Facility Could Be Next</h2>
+            <p className="text-white/70 text-lg mb-10">Join schools, academies, clubs, and communities who trusted LayingStone to build world-class sports infrastructure.</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact" className="bg-[#D4AF37] text-[#1F3A5F] font-semibold px-8 py-4 rounded-xl hover:bg-[#c9a430] transition-colors">
                 Start Your Project
               </Link>
-              <Link href="/residential-construction" className="border border-white/30 text-white font-semibold px-8 py-4 rounded-xl hover:bg-white/10 transition-colors">
-                View Packages
+              <Link href="/sport-infra" className="border border-white/30 text-white font-semibold px-8 py-4 rounded-xl hover:bg-white/10 transition-colors">
+                Explore Sports Infra
               </Link>
             </div>
           </div>

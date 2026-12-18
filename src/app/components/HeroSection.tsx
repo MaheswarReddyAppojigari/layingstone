@@ -14,40 +14,40 @@ interface HeroSlide {
 
 const heroSlides: HeroSlide[] = [
   {
-    id: 'residential',
-    category: 'Residential Construction',
-    image: 'https://img.rocket.new/generatedImages/rocket_gen_img_141dc386f-1785389695195.png',
-    alt: 'Modern Indian residential villa under construction with premium architecture and landscaped surroundings',
-  },
-  {
-    id: 'commercial',
-    category: 'Commercial Construction',
-    image: 'https://img.rocket.new/generatedImages/rocket_gen_img_16e2a8f2e-1777342993312.png',
-    alt: 'Modern commercial office building with glass facade and contemporary architectural design',
-  },
-  {
-    id: 'residential-interiors',
-    category: 'Residential Interiors',
-    image: 'https://img.rocket.new/generatedImages/rocket_gen_img_13a951f02-1772213701492.png',
-    alt: 'Luxury residential interior living room with premium furnishings, elegant lighting and sophisticated design',
-  },
-  {
-    id: 'commercial-interiors',
-    category: 'Commercial Interiors',
-    image: 'https://img.rocket.new/generatedImages/rocket_gen_img_10e8c9864-1767639760417.png',
-    alt: 'Modern corporate office interior with open workstations, natural light and professional design',
-  },
-  {
-    id: 'sports-infra',
-    category: 'Sports Infra',
+    id: 'football',
+    category: 'Football Turf',
     image: 'https://img.rocket.new/generatedImages/rocket_gen_img_1035470d6-1764795595308.png',
     alt: 'Professional football turf with synthetic grass, floodlights and stadium-grade sports infrastructure',
   },
   {
-    id: 'landscaping',
-    category: 'Landscaping',
-    image: 'https://img.rocket.new/generatedImages/rocket_gen_img_1dc857b6b-1783539039128.png',
-    alt: 'Premium residential landscape design with manicured lawn, garden beds, hardscape pathways and outdoor living area',
+    id: 'badminton',
+    category: 'Badminton Courts',
+    image: 'https://img.rocket.new/generatedImages/rocket_gen_img_1c0c41ec9-1772226714692.png',
+    alt: 'Professional indoor badminton court with premium flooring and overhead lighting',
+  },
+  {
+    id: 'tennis',
+    category: 'Tennis Courts',
+    image: 'https://images.unsplash.com/photo-1659427948877-526b77c74732',
+    alt: 'Professional outdoor tennis court with blue acrylic surface and white court lines',
+  },
+  {
+    id: 'basketball',
+    category: 'Basketball Arenas',
+    image: 'https://img.rocket.new/generatedImages/rocket_gen_img_10698159f-1772635949918.png',
+    alt: 'Professional indoor basketball court with hardwood flooring and arena lighting',
+  },
+  {
+    id: 'padel',
+    category: 'Padel Courts',
+    image: 'https://img.rocket.new/generatedImages/rocket_gen_img_18802a80d-1776552673942.png',
+    alt: 'FIP-certified padel court with full panoramic glass panels and artificial turf surface',
+  },
+  {
+    id: 'athletic-track',
+    category: 'Athletic Tracks',
+    image: 'https://images.unsplash.com/photo-1534185372994-55f9e64235c4',
+    alt: 'Synthetic athletic running track with red PU surface and lane markings',
   },
 ];
 
@@ -139,14 +139,14 @@ export default function HeroSection() {
             className="text-hero-display font-bold text-white mb-6 fade-in-up stagger-2 opacity-0"
             style={{ textShadow: '0 2px 20px rgba(0,0,0,0.3)' }}
           >
-            Engineering Spaces
+            Engineering Grounds
             <br />
-            <span className="text-accent">Building Legacies</span>
+            <span className="text-accent">Building Champions</span>
           </h1>
 
           {/* Subheading */}
           <p className="text-lg lg:text-xl text-white/80 font-light leading-relaxed max-w-xl mb-10 fade-in-up stagger-3 opacity-0">
-            Premium Residential, Commercial and Infrastructure Construction Services Across India.
+            Turnkey Sports Infrastructure — Artificial Turf Grounds, Courts, Athletic Tracks, and Multi-Sport Arenas Across India.
           </p>
 
           {/* CTAs */}

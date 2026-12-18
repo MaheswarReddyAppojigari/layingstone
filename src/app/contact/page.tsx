@@ -7,12 +7,12 @@ import ContactHero from './components/ContactHero';
 import ContactMain from './components/ContactMain';
 
 export const metadata: Metadata = {
-  title: 'Contact Us | LayingStone Construction',
-  description: 'Get in touch with LayingStone for a free consultation on residential or commercial construction projects. Call, WhatsApp, or fill our contact form.',
+  title: 'Contact Us | LayingStone Sports Infra',
+  description: 'Get in touch with LayingStone Sports Infra for a free consultation on courts, artificial turf grounds, athletic tracks, and turnkey sports facilities.',
   alternates: { canonical: 'https://layingstone.in/contact' },
   openGraph: {
-    title: 'Contact LayingStone — Free Construction Consultation',
-    description: 'Reach our expert team for residential and commercial construction inquiries across India.',
+    title: 'Contact LayingStone — Free Sports Infrastructure Consultation',
+    description: 'Reach our sports infrastructure team for turnkey courts, turf pitches, athletic tracks, and multi-sport arenas across India.',
     url: 'https://layingstone.in/contact',
     images: [{ url: '/assets/images/app_logo.png', width: 1200, height: 630 }],
   },

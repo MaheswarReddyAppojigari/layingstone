@@ -30,11 +30,11 @@ export default function CtaSection() {
       >
         <div className="accent-line mx-auto mb-6" />
         <h2 id="cta-heading" className="text-section-title font-bold text-white mb-4">
-          Let&apos;s Build Your Dream Project
+          Let&apos;s Build Your Next Sports Facility
         </h2>
         <p className="text-white/70 text-lg mb-10 max-w-2xl mx-auto">
-          Get a free consultation and transparent estimate. No obligations, just honest advice from
-          our expert engineers.
+          Get a free site consultation and turnkey estimate for your court, turf, or multi-sport
+          arena from our sports infrastructure engineers.
         </p>
         <div className="flex flex-wrap gap-4 justify-center">
           <Link href="/contact" className="btn-primary text-base px-8 py-4">

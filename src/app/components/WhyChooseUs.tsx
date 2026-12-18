@@ -6,35 +6,33 @@ import Icon from '@/components/ui/AppIcon';
 const reasons = [
   {
     icon: 'AcademicCapIcon',
-    title: 'Experienced Engineers',
-    desc: 'Experienced engineers and project teams ensure coordinated execution, quality workmanship, and timely delivery.',
+    title: 'Sports Infra Specialists',
+    desc: 'Specialized civil and sports engineering teams ensuring precision sub-base preparation, drainage, and surface execution.',
   },
   {
     icon: 'UserGroupIcon',
-    title: 'In House Architects',
-    desc: 'Our in-house architect team creates innovative,functional and sustainable designs tailored to your vision',
+    title: '2D & 3D Facility Design',
+    desc: 'Our in-house design team creates 2D/3D court layouts, floodlighting plans, and multi-sport designs tailored to your site.',
   },
   {
     icon: 'CubeIcon',
-    title: 'Quality Materials',
-    desc: 'We use only branded materials — JSW steel, UltraTech cement, Kajaria tiles, Jaquar fittings.',
+    title: 'Certified Sports Surfaces',
+    desc: 'We partner with global leaders — CCGrass, Bellinturf, Pacecourt, KDF, Unica, and FIBA/ITF-certified PP tile systems.',
   },
-
   {
     icon: 'BanknotesIcon',
-    title: 'Transparent Pricing',
-    desc: 'Fixed per sq.ft pricing with zero hidden charges. Complete cost breakdown before you sign.',
+    title: 'Transparent Turnkey Pricing',
+    desc: 'Clear itemized estimates covering civil base works, surfacing, fencing, and lighting with zero hidden charges.',
   },
-
   {
     icon: 'ShieldCheckIcon',
-    title: 'Safety Standards',
-    desc: 'ISO-certified safety protocols with daily safety audits and worker welfare programs.',
+    title: 'International Standards',
+    desc: 'ISO 9001, 14001 & 45001 certified execution built to BWF, ITF, FIBA, FIP, World Athletics, and FIFA guidelines.',
   },
   {
     icon: 'ClockIcon',
-    title: 'On-Time Delivery',
-    desc: '98% of our projects are delivered on schedule with milestone-based progress tracking.',
+    title: 'On-Time Delivery & Care',
+    desc: '98% of our courts and turfs are delivered on schedule, backed by surface warranties up to 8 years and maintenance support.',
   },
 ];
 
@@ -67,14 +65,14 @@ export default function WhyChooseUs() {
         >
           <div className="accent-line mx-auto mb-4" />
           <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-3">
-            Why LayingStone
+            About LayingStone Sports Infra
           </p>
           <h2 id="why-heading" className="text-section-title font-bold text-foreground">
-            Built on Trust, Delivered with Excellence
+            Built for Performance, Engineered to Last
           </h2>
           <p className="mt-4 text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-            Every project we undertake is a commitment to quality, transparency, and your peace of
-            mind.
+            LayingStone is a dedicated sports infrastructure company delivering turnkey courts,
+            artificial turf grounds, and multi-sport arenas with precision and reliability.
           </p>
         </div>
 

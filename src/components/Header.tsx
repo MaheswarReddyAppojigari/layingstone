@@ -10,23 +10,11 @@ const navLinks = [
   { label: 'About', href: '/#about' },
   {
     label: 'Services',
-    href: '#',
+    href: '/sport-infra',
     children: [
-      { label: 'Residential', href: '/residential-construction' },
-      { label: 'Commercial', href: '/commercial' },
-      {
-        label: 'Interiors',
-        href: '#',
-        children: [
-          { label: 'Residential Interiors', href: '/services/interiors/residential' },
-          { label: 'Commercial Interiors', href: '/services/interiors/commercial' },
-        ],
-      },
       { label: 'Sport Infra', href: '/sport-infra' },
-      { label: 'Landscaping', href: '/landscaping' },
     ],
   },
-  { label: 'Industries', href: '/industries' },
   { label: 'Portfolio', href: '/portfolio' },
   { label: 'Careers', href: '/#careers' },
   { label: 'Contact', href: '/contact' },

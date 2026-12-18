@@ -17,22 +17,22 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://layingstone.in'),
-  title: 'LayingStone — Premium Construction Company in India',
-  description: 'LayingStone delivers premium residential, commercial and infrastructure construction services across India. Transparent pricing, branded materials, and turnkey solutions.',
+  title: 'LayingStone — Premier Sports Infrastructure Company in India',
+  description: 'LayingStone delivers turnkey sports infrastructure across India — artificial turf football grounds, badminton, tennis, basketball & padel courts, cricket pitches, and athletic tracks.',
   icons: {
     icon: [{ url: '/favicon.ico', type: 'image/x-icon' }],
   },
   openGraph: {
-    title: 'LayingStone — Premium Construction Company in India',
-    description: 'Premium residential, commercial and infrastructure construction services across India.',
+    title: 'LayingStone — Premier Sports Infrastructure Company in India',
+    description: 'Turnkey sports infrastructure across India — artificial turf pitches, courts, tracks, and multi-sport arenas.',
     url: 'https://layingstone.in',
     siteName: 'LayingStone',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'LayingStone — Premium Construction Company in India',
-    description: 'Premium residential, commercial and infrastructure construction services across India.',
+    title: 'LayingStone — Premier Sports Infrastructure Company in India',
+    description: 'Turnkey sports infrastructure across India — artificial turf pitches, courts, tracks, and multi-sport arenas.',
   },
 };
 

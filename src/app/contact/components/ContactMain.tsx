@@ -62,7 +62,7 @@ export default function ContactMain() {
                 We&apos;re Here to Help
               </h2>
               <p className="text-muted-foreground text-sm leading-relaxed">
-                Whether you&apos;re planning a new home, commercial project, or renovation, our experts are ready to guide you.
+                Whether you&apos;re planning an artificial turf ground, indoor badminton court, padel arena, or multi-sport complex, our experts are ready to guide you.
               </p>
             </div>
 
@@ -226,13 +226,16 @@ export default function ContactMain() {
                       onChange={handleChange}
                       className="w-full px-4 py-3 rounded-xl border border-border bg-background text-foreground focus:outline-none focus:ring-2 focus:ring-accent text-sm"
                     >
-                      <option value="">Select a service</option>
-                      <option value="residential">Residential Construction</option>
-                      <option value="commercial">Commercial Construction</option>
-                      <option value="interiors">Interior Design</option>
-                      <option value="sport-infra">Sport Infrastructure</option>
-                      <option value="landscaping">Landscaping</option>
-                      <option value="other">Other</option>
+                      <option value="">Select a sports infra service</option>
+                      <option value="football-turf">Football Artificial Turf</option>
+                      <option value="badminton">Badminton Court</option>
+                      <option value="tennis-pickleball">Tennis / Pickleball Court</option>
+                      <option value="basketball-multipurpose">Basketball / Multipurpose Court</option>
+                      <option value="cricket">Cricket Ground / Practice Nets</option>
+                      <option value="padel-squash">Padel / Squash Court</option>
+                      <option value="athletic-skating">Athletic Track / Skating Rink</option>
+                      <option value="maintenance">Resurfacing &amp; Maintenance</option>
+                      <option value="other">Other Sports Facility</option>
                     </select>
                   </div>
 
@@ -247,7 +250,7 @@ export default function ContactMain() {
                       required
                       value={form.message}
                       onChange={handleChange}
-                      placeholder="Tell us about your project requirements, location, budget, and timeline..."
+                      placeholder="Tell us about your sports facility requirements, sport type, area/dimensions, location, and timeline..."
                       className="w-full px-4 py-3 rounded-xl border border-border bg-background text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-accent text-sm resize-none"
                     />
                   </div>

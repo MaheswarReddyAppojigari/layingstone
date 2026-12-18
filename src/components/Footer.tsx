@@ -4,17 +4,11 @@ import AppLogo from '@/components/ui/AppLogo';
 
 const footerLinks = {
   services: [
-    { label: 'Residential Construction', href: '/residential-construction' },
-    { label: 'Commercial Construction', href: '/commercial' },
-    { label: 'Residential Interiors', href: '/residential-interiors' },
-    { label: 'Commercial Interiors', href: '/commercial-interiors' },
     { label: 'Sport Infrastructure', href: '/sport-infra' },
-    { label: 'Landscaping', href: '/landscaping' },
   ],
   company: [
     { label: 'About Us', href: '/#about' },
     { label: 'Portfolio', href: '/portfolio' },
-    { label: 'Industries', href: '/industries' },
     { label: 'Careers', href: '/#careers' },
     { label: 'Contact', href: '/contact' },
   ],
@@ -38,7 +32,7 @@ export default function Footer() {
               <span className="font-bold text-xl tracking-tight text-white">LayingStone</span>
             </div>
             <p className="text-white/60 text-sm leading-relaxed mb-6">
-              Premium construction company delivering residential, commercial, and infrastructure projects across India with transparency and excellence.
+              Specialized sports infrastructure company delivering world-class courts, artificial turf grounds, athletic tracks, and turnkey arenas across India.
             </p>
             <div className="flex gap-3">
               {['facebook', 'instagram', 'linkedin', 'youtube']?.map((social) => (
