@@ -105,21 +105,26 @@ export default function ContactMain() {
             <div>
               <p className="text-sm font-semibold text-foreground mb-3">Follow Us</p>
               <div className="flex gap-3">
-                {[
-                  { name: 'Instagram', href: '#', label: 'IN' },
-                  { name: 'Facebook', href: '#', label: 'FB' },
-                  { name: 'LinkedIn', href: '#', label: 'LI' },
-                  { name: 'YouTube', href: '#', label: 'YT' },
-                ].map((s) => (
-                  <a
-                    key={s.name}
-                    href={s.href}
-                    aria-label={`Follow LayingStone on ${s.name}`}
-                    className="w-10 h-10 rounded-full bg-secondary border border-border flex items-center justify-center text-xs font-bold text-foreground hover:bg-accent hover:text-accent-foreground hover:border-accent transition-colors"
-                  >
-                    {s.label}
-                  </a>
-                ))}
+                <a
+                  href="#"
+                  aria-label="Follow LayingStone on Instagram"
+                  className="w-10 h-10 rounded-full bg-secondary border border-border flex items-center justify-center text-foreground hover:bg-accent hover:text-accent-foreground hover:border-accent transition-colors"
+                >
+                  <svg viewBox="0 0 24 24" className="w-4 h-4 fill-none stroke-current" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                  </svg>
+                </a>
+                <a
+                  href="#"
+                  aria-label="Follow LayingStone on LinkedIn"
+                  className="w-10 h-10 rounded-full bg-secondary border border-border flex items-center justify-center text-foreground hover:bg-accent hover:text-accent-foreground hover:border-accent transition-colors"
+                >
+                  <svg viewBox="0 0 24 24" className="w-4 h-4 fill-current" aria-hidden="true">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                  </svg>
+                </a>
               </div>
             </div>
           </div>
